@@ -9,15 +9,22 @@ const workos = new WorkOS(process.env.WORKOS_API_KEY || "");
 const clientId = process.env.WORKOS_CLIENT_ID || "";
 
 // Helper function to generate OAuth URL
-export async function getAuthorizationUrl() {
+export async function getAuthorizationUrl(
+  provider: "GoogleOAuth" | "GitHubOAuth" = "GoogleOAuth",
+  mode: "signup" | "login" = "signup"
+) {
   const redirectUri =
     process.env.WORKOS_REDIRECT_URI || "http://localhost:3000/auth/callback";
 
-  return workos.userManagement.getAuthorizationUrl({
-    provider: "GoogleOAuth",
+  // Generate the base auth URL
+  const authUrl = await workos.userManagement.getAuthorizationUrl({
+    provider,
     clientId,
     redirectUri,
   });
+
+  // Append the mode as a URL parameter to track intent
+  return `${authUrl}&mode=${mode}`;
 }
 
 // Exchange authorization code for user profile

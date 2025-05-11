@@ -12,4 +12,11 @@ export {
 } from "./auth-server";
 
 // Re-export client functions (these will work in Client Components)
-export { clearUserSession, useAuthRedirect } from "./auth-client";
+export {
+  clearUserSession,
+  useAuthRedirect,
+  useUserProfile,
+} from "./auth-client";
+
+// Re-export types
+export type { UserProfile } from "./auth-client";

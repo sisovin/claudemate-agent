@@ -9,7 +9,6 @@ export default function AuthHandler() {
   const router = useRouter();
   const code = searchParams.get("code");
   const [status, setStatus] = useState("Processing");
-
   useEffect(() => {
     async function processAuth() {
       if (!code) {
@@ -18,7 +17,13 @@ export default function AuthHandler() {
       }
 
       try {
-        setStatus("Authenticating...");
+        // Get the auth mode (signup or login) from URL parameters
+        const mode = searchParams.get("mode") || "signup";
+
+        setStatus(
+          mode === "signup" ? "Creating your account..." : "Logging you in..."
+        );
+
         // Exchange code for WorkOS user profile
         const user = await authenticateUser(code);
 

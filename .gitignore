@@ -9,6 +9,7 @@ node_modules/
 
 # Clerk configuration (can include secrets)
 /.clerk/
+/.next/
 
 # Build output
 dist/

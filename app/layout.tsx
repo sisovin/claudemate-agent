@@ -4,6 +4,7 @@ import { Toaster } from "@/components/ui/toaster";
 import "@/styles/globals.css";
 import type { Metadata } from "next";
 import { Inter } from "next/font/google";
+import { LanguageProvider } from "./providers/LanguageProvider";
 
 const inter = Inter({ subsets: ["latin"] });
 
@@ -22,8 +23,10 @@ export default function RootLayout({
       <body className={inter.className}>
         <ConvexProvider>
           <ThemeProvider attribute="class" defaultTheme="system" enableSystem>
-            <Toaster />
-            {children}
+            <LanguageProvider>
+              <Toaster />
+              {children}
+            </LanguageProvider>
           </ThemeProvider>
         </ConvexProvider>
       </body>
