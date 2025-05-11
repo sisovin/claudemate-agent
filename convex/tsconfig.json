@@ -1,0 +1,15 @@
+{
+  "extends": "../tsconfig.json",
+  "compilerOptions": {
+    "target": "ES2020",
+    "module": "ESNext",
+    "moduleResolution": "node",
+    "esModuleInterop": true,
+    "rootDir": "..",
+    "baseUrl": ".",
+    "paths": {
+      "./_generated/*": ["./_generated/*"]
+    }
+  },
+  "include": ["./**/*.ts", "./_generated/**/*.ts"]
+}

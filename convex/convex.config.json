@@ -1,0 +1,8 @@
+{
+  "name": "claudemate-agent",
+  "version": "0.1.0",
+  "private": true,
+  "config": {
+    "projectId": "your-convex-project-id"
+  }
+}

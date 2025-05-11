@@ -1,0 +1,52 @@
+/* Sidebar component styles */
+
+/* Sidebar dimensions */
+:root {
+  --sidebar-width-value: 16rem;
+  --sidebar-width-mobile-value: 18rem;
+  --sidebar-width-icon-value: 3rem;
+}
+
+/* Sidebar width classes */
+.sidebar-width {
+  --sidebar-width: var(--sidebar-width-value);
+  --sidebar-width-icon: var(--sidebar-width-icon-value);
+}
+
+.sidebar-width-mobile {
+  --sidebar-width: var(--sidebar-width-mobile-value);
+}
+
+/* Skeleton width class */
+.sidebar-skeleton-width {
+  --skeleton-width: attr(data-width);
+}
+
+/* Dynamically generated skeleton widths */
+.skeleton-width-50 {
+  --skeleton-width: 50%;
+}
+.skeleton-width-55 {
+  --skeleton-width: 55%;
+}
+.skeleton-width-60 {
+  --skeleton-width: 60%;
+}
+.skeleton-width-65 {
+  --skeleton-width: 65%;
+}
+.skeleton-width-70 {
+  --skeleton-width: 70%;
+}
+.skeleton-width-75 {
+  --skeleton-width: 75%;
+}
+.skeleton-width-80 {
+  --skeleton-width: 80%;
+}
+.skeleton-width-85 {
+  --skeleton-width: 85%;
+}
+.skeleton-width-90 {
+  --skeleton-width: 90%;
+}

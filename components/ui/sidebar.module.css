@@ -1,0 +1,37 @@
+.sidebar-container {
+  --sidebar-width: 16rem;
+  --sidebar-width-icon: 3rem;
+}
+
+.sidebar-mobile {
+  --sidebar-width: 18rem;
+}
+
+/* Dynamically generated skeleton widths */
+.skeleton-width-50 {
+  --skeleton-width: 50%;
+}
+.skeleton-width-55 {
+  --skeleton-width: 55%;
+}
+.skeleton-width-60 {
+  --skeleton-width: 60%;
+}
+.skeleton-width-65 {
+  --skeleton-width: 65%;
+}
+.skeleton-width-70 {
+  --skeleton-width: 70%;
+}
+.skeleton-width-75 {
+  --skeleton-width: 75%;
+}
+.skeleton-width-80 {
+  --skeleton-width: 80%;
+}
+.skeleton-width-85 {
+  --skeleton-width: 85%;
+}
+.skeleton-width-90 {
+  --skeleton-width: 90%;
+}
